@@ -10,6 +10,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/deploy-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
+[🌐 Open the App](https://handlevault-official.github.io/crisp-launch-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+
+
 </div>
 
 ---
