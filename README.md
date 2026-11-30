@@ -31,12 +31,14 @@ Part of the **Crisp Suite** ecosystem.
 | --- | --- | --- |
 | UI Structure | `index.html` | Renders the launch sequence interface, operational status windows, and success confirmation cards with inline bindings. |
 | Logic Layer | `repo.js` | Manages launch parameters, mission windows, and unique status codes (`CRISP-LAUNCH-*`). |
-| Deployment & Release | `.github/workflows/deploy.yml` | Automated release/deploy pipeline via GitHub Actions directly to GitHub Pages. |
+| Deployment | `.github/workflows/deploy.yml` | Fully automated via GitHub Actions directly to GitHub Pages. |
 
-### 🚀 Quick Start / Release Setup
+</div>
 
-1. Clone the repository:
+---
 
-   ```bash
-   git clone [https://github.com/handlevault-official/crisp-launch-gate.git](https://github.com/handlevault-official/crisp-launch-gate.git)
-   
+Part of the **Crisp Suite** by **HandleVault**
+
+</details>
+
+</div>
