@@ -2,6 +2,11 @@
 
 <img src="./assets/crisp-launch-gate.png" alt="Rocket launching between a waitlist priority queue and a VIP pass" width="700" />
 
+<details>
+<summary></summary>
+
+<br />
+
 # 🚀 Crisp Launch Gate
 
 **Electric cyan early access product drop and startup waitlist priority queue portal featuring multi-step screening and VIP pass generation.**
@@ -12,43 +17,26 @@
 
 [🌐 Open the App](https://handlevault-official.github.io/crisp-launch-gate/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
-
-</div>
-
 ---
 
-## 📖 About
+<div align="left">
+
+### 📖 About
 
 Part of the **Crisp Suite** ecosystem.
 
-## 🏗️ Architecture & Design
+### 🏗️ Architecture & Design
 
 | Layer | File | Role |
 | --- | --- | --- |
 | UI Structure | `index.html` | Renders the launch sequence interface, operational status windows, and success confirmation cards with inline bindings. |
 | Logic Layer | `repo.js` | Manages launch parameters, mission windows, and unique status codes (`CRISP-LAUNCH-*`). |
-| Deployment | `.github/workflows/deploy.yml` | Fully automated via GitHub Actions directly to GitHub Pages. |
+| Deployment & Release | `.github/workflows/deploy.yml` | Automated release/deploy pipeline via GitHub Actions directly to GitHub Pages. |
 
-## 🚀 Quick Start / Local Development
+### 🚀 Quick Start / Release Setup
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/handlevault-official/crisp-launch-gate.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd crisp-launch-gate
-   ```
-
-3. Open `index.html` in your browser.
-
----
-
-<div align="center">
-
-Part of the **Crisp Suite** by **HandleVault**
-
-</div>
+   git clone [https://github.com/handlevault-official/crisp-launch-gate.git](https://github.com/handlevault-official/crisp-launch-gate.git)
+   
